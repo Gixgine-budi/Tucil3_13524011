@@ -1,0 +1,179 @@
+:root {
+  color: #222;
+  background: #fafafa;
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+}
+
+.wrap {
+  max-width: 52rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.muted {
+  color: #555;
+  font-size: 0.9rem;
+  margin: 0 0 1rem;
+}
+
+.panel {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+  color: #444;
+}
+
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 0.5rem;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+}
+
+select {
+  padding: 0.35rem 0.5rem;
+  min-width: 10rem;
+}
+
+button {
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+button:focus,
+textarea:focus,
+select:focus {
+  outline: 1px solid #888;
+  outline-offset: 1px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.row.gap {
+  align-items: flex-start;
+}
+
+.heuristic-col {
+  flex: 1;
+  min-width: 14rem;
+}
+
+.heuristic-desc {
+  margin: 0.5rem 0 0;
+  padding: 0.5rem;
+  border: 1px solid #eee;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  max-width: 28rem;
+  color: #555;
+}
+
+.heuristic-desc.hidden {
+  display: none !important;
+}
+
+.actions {
+  margin-left: auto;
+  align-self: flex-end;
+}
+
+.file-btn input {
+  display: none;
+}
+
+.file-btn {
+  display: inline-block;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #ccc;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.file-btn:focus-within {
+  outline: 1px solid #888;
+}
+
+.out,
+.err,
+.grid-out {
+  margin: 0;
+  padding: 0.5rem;
+  border: 1px solid #eee;
+  background: #fafafa;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+.err {
+  border-color: #ccc;
+  color: #333;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.playback-controls {
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.grow {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.grow input[type="range"] {
+  width: 100%;
+  margin-top: 0.35rem;
+}
+
+input[type="range"] {
+  accent-color: #666;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ice Sliding Puzzle Solver</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Ice sliding puzzle</h1>
+    <p class="muted">Paste puzzle text or load a .txt file. Then choose algorithm and run.</p>
+
+    <section class="panel">
+      <label for="puzzle">Puzzle</label>
+      <textarea id="puzzle" rows="18" spellcheck="false" placeholder="N M&#10;grid lines&#10;cost lines"></textarea>
+      <div class="row">
+        <label class="file-btn">
+          Load file
+          <input type="file" id="file" accept=".txt,text/plain">
+        </label>
+      </div>
+    </section>
+
+    <section class="panel row gap">
+      <div>
+        <label for="algorithm">Algorithm</label>
+        <select id="algorithm">
+          <option value="UCS">UCS</option>
+          <option value="GBFS">GBFS</option>
+          <option value="A*">A*</option>
+          <option value="IDA*">IDA*</option>
+        </select>
+      </div>
+      <div class="heuristic-col">
+        <label for="heuristic">Heuristic</label>
+        <select id="heuristic">
+          <option value="">(n/a for UCS)</option>
+          <option value="H1">H1</option>
+          <option value="H2">H2</option>
+          <option value="H3">H3</option>
+          <option value="H4">H4</option>
+          <option value="H5">H5</option>
+        </select>
+        <p id="heuristic-desc" class="heuristic-desc" aria-live="polite"></p>
+      </div>
+      <div class="actions">
+        <button type="button" id="solve">Solve</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Result</h2>
+      <pre id="stats" class="out"></pre>
+      <pre id="error" class="err hidden"></pre>
+    </section>
+
+    <section class="panel hidden" id="playback-section">
+      <h2>Playback</h2>
+      <div class="row gap playback-controls">
+        <button type="button" id="prev">Prev</button>
+        <button type="button" id="next">Next</button>
+        <label class="grow">
+          Step <span id="step-num">0</span> / <span id="step-max">0</span>
+          <input type="range" id="scrub" min="0" max="0" value="0">
+        </label>
+      </div>
+      <pre id="grid" class="grid-out"></pre>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
